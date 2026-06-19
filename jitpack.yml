@@ -1,2 +1,5 @@
 jdk:
   - openjdk21
+script:
+      - ./gradlew :tailwind_colors:assembleRelease
+      - ./gradlew :tailwind_colors:publishReleasePublicationToMavenLocal
